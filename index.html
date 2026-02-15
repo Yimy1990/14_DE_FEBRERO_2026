@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Una Sorpresa Para Angelica!</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@300;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Intro: The Gift Box -->
+    <div id="intro-layer">
+        <div class="gift-container" id="gift-box">
+            <div class="gift-lid">
+                <div class="bow"></div>
+            </div>
+            <div class="gift-body"></div>
+            <p class="click-hint">Toca para abrir 🎁</p>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden Initially) -->
+    <main id="main-content" class="hidden">
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1 class="animate-pop">¡Feliz San Valentín!</h1>
+            <h2 class="animate-slide">Angelica Sharon Duran Condori</h2>
+            <p class="love-note">Hoy celebramos nuestro amor de la forma más colorida.</p>
+        </section>
+
+        <!-- Interactive Envelopes -->
+        <section class="letters-section">
+            <h3>💌 Mis Cartas para Ti (Ábrelas)</h3>
+            <div class="envelopes-grid">
+
+                <!-- Past -->
+                <div class="envelope-wrapper" onclick="openLetter('past')">
+                    <div class="envelope" id="env-past">
+                        <div class="front">
+                            <div class="flap"></div>
+                            <div class="seal">❤</div>
+                            <span class="label">El Pasado</span>
+                        </div>
+                        <div class="letter">
+                            <p>Desde el primer día que te vi, supe que mi vida cambiaría para siempre. Gracias por
+                                elegirme.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Present -->
+                <div class="envelope-wrapper" onclick="openLetter('present')">
+                    <div class="envelope" id="env-present">
+                        <div class="front">
+                            <div class="flap"></div>
+                            <div class="seal">❤</div>
+                            <span class="label">El Presente</span>
+                        </div>
+                        <div class="letter">
+                            <p>Cada día a tu lado es un regalo. Amo tu sonrisa, tu fuerza y cómo haces todo mejor.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Future -->
+                <div class="envelope-wrapper" onclick="openLetter('future')">
+                    <div class="envelope" id="env-future">
+                        <div class="front">
+                            <div class="flap"></div>
+                            <div class="seal">❤</div>
+                            <span class="label">El Futuro</span>
+                        </div>
+                        <div class="letter">
+                            <p>No puedo esperar a envejecer contigo, cumplir todos nuestros sueños y seguir amándote.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Photo Carousel -->
+        <section class="carousel-section">
+            <h3>📸 Nuestros Mejores Momentos</h3>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <!-- User Photos -->
+                    <div class="slide"><img src="14_02_2026 (1).jpg" alt="Recuerdo 1"></div>
+                    <div class="slide"><img src="14_02_2026 (2).jpg" alt="Recuerdo 2"></div>
+                    <div class="slide"><img src="14_02_2026 (3).jpg" alt="Recuerdo 3"></div>
+                    <div class="slide"><img src="14_02_2026 (4).jpg" alt="Recuerdo 4"></div>
+                    <div class="slide"><img src="14_02_2026 (5).jpg" alt="Recuerdo 5"></div>
+                    <div class="slide"><img src="14_02_2026 (6).jpg" alt="Recuerdo 6"></div>
+                    <div class="slide"><img src="14_02_2026 (7).jpg" alt="Recuerdo 7"></div>
+                    <div class="slide"><img src="14_02_2026 (8).jpg" alt="Recuerdo 8"></div>
+                    <div class="slide"><img src="14_02_2026 (9).jpg" alt="Recuerdo 9"></div>
+                    <div class="slide"><img src="14_02_2026 (10).jpg" alt="Recuerdo 10"></div>
+                    <div class="slide"><img src="14_02_2026 (11).jpg" alt="Recuerdo 11"></div>
+                    <div class="slide"><img src="14_02_2026 (12).jpg" alt="Recuerdo 12"></div>
+                    <div class="slide"><img src="14_02_2026 (13).jpg" alt="Recuerdo 13"></div>
+                    <div class="slide"><img src="14_02_2026 (14).jpg" alt="Recuerdo 14"></div>
+                    <div class="slide"><img src="14_02_2026 (15).jpg" alt="Recuerdo 15"></div>
+                    <div class="slide"><img src="14_02_2026 (16).jpg" alt="Recuerdo 16"></div>
+                    <div class="slide"><img src="14_02_2026 (17).jpg" alt="Recuerdo 17"></div>
+                    <div class="slide"><img src="14_02_2026 (18).jpg" alt="Recuerdo 18"></div>
+                    <div class="slide"><img src="14_02_2026 (19).jpg" alt="Recuerdo 19"></div>
+                    <div class="slide"><img src="14_02_2026 (20).jpg" alt="Recuerdo 20"></div>
+                    <div class="slide"><img src="14_02_2026 (21).jpg" alt="Recuerdo 21"></div>
+                    <div class="slide"><img src="14_02_2026 (22).jpg" alt="Recuerdo 22"></div>
+                    <div class="slide"><img src="14_02_2026 (23).jpg" alt="Recuerdo 23"></div>
+                    <div class="slide"><img src="14_02_2026 (24).jpg" alt="Recuerdo 24"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Meter -->
+        <section class="meter-section">
+            <h3>¿Cuánto te amo?</h3>
+            <div class="meter-container">
+                <input type="range" min="0" max="100" value="50" class="slider" id="love-slider">
+                <p id="meter-text">¡Mueve el corazón!</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Con todo mi corazón, para mi esposa.</p>
+        </footer>
+
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="hidden">
+        <span id="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Enlarged Photo">
+    </div>
+
+    <!-- Audio -->
+    <audio id="bg-music" loop>
+        <source src="TEMA SAN VALENTIN.mpeg" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
